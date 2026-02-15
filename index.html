@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#ff6fae" />
+  <title>💗 Para ti</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Fondo animado -->
+  <div class="bg" aria-hidden="true">
+    <div class="grain"></div>
+    <div class="petals" id="petals"></div>
+  </div>
+
+  <!-- Música opcional -->
+  <audio id="bgMusic" preload="none" loop>
+    <!-- ✅ PON AQUÍ TU CANCIÓN: crea carpeta /audio/ y cambia el nombre -->
+    <!-- <source src="audio/tu-cancion.mp3" type="audio/mpeg" /> -->
+  </audio>
+
+  <header class="topbar">
+    <button class="pill" id="musicBtn" type="button" aria-label="Activar música">
+      <span class="pillDot"></span>
+      <span id="musicLabel">Música (opcional)</span>
+    </button>
+
+    <a class="pill ghost" href="#galeria">Ver fotos</a>
+  </header>
+
+  <main class="wrap">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="card heroCard">
+        <div class="badge">🌸 Carta para el amor de mi vida</div>
+
+        <h1 class="title">
+          <!-- ✍️ ESCRIBE AQUÍ SU NOMBRE -->
+          Para: <span class="pinkGlow">MI PRINCESA PRECIOSA</span>
+        </h1>
+
+        <p class="subtitle">
+          <!-- ✍️ ESCRIBE AQUÍ UNA FRASE CORTA -->
+          “Somos Eternos Mi Cielo...”
+        </p>
+
+        <div class="ctaRow">
+          <a class="btn" href="#carta">Abrir la carta</a>
+          <button class="btn secondary" id="confettiBtn" type="button">🌷 Lluvia de flores</button>
+        </div>
+
+        <div class="tiny">
+          <!-- ✍️ ESCRIBE AQUÍ UN DETALLE (fecha, lugar, etc.) -->
+          Hecha con cariño — "14 de Febrero del 2026"
+        </div>
+      </div>
+
+      <div class="card polaroidCard" aria-label="Foto principal">
+        <div class="polaroid">
+          <img id="heroImg" src="fotos/foto1.jpg" alt="Foto de nosotros" />
+          <div class="polaroidCaption">
+            <!-- ✍️ ESCRIBE AQUÍ UN PIE DE FOTO -->
+            Tu y Yo
+          </div>
+        </div>
+
+        <div class="dots" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARTA -->
+    <section id="carta" class="section">
+      <div class="card letter">
+        <div class="letterHeader">
+          <div class="stamp">💌</div>
+          <div>
+            <h2 class="h2">
+              <!-- ✍️ TÍTULO -->
+              Desde que te conocí...
+            </h2>
+            <p class="muted">
+              <!-- ✍️ LÍNEA CORTA -->
+              Siempre que te miro, esta vida me hace sentido...
+            </p>
+          </div>
+        </div>
+
+        <div class="letterBody">
+          <!-- ✍️ PEGA AQUÍ TU CARTA (puedes usar saltos de línea) -->
+          <p>
+            Realmente es demasiado lo que tengo que decir, hasta raro seria que no fuera así, la verdad de todo empieza desde la primera vez que te conocí, de verdad cambiaste mi perspectiva de belleza para mí, yo venia realmente limpio, pero desde que te vi por primera vez me volví completamente loco, adicto a ti, no había noche que no pudiese dejar de pensar en ti, día que no pensara en ti, y cuando poco a poco te fui conociendo, no te vi como algo rico nada más, no te vi como una niña x, si no que realmente vi que dentro de ti había algo lindo, algo hermoso, y eso es el hecho de que me diste a conocer a la pequeña niña que hay dentro de ti.
+          </p>
+          <p>
+            Al conocerte poco a poco me entraba la necesidad de quererte dar todo, sentía y siento que lo mereces todo, eres sin mentirte el hecho de belleza como mujer, por eso mismo es que al inicio me molestaba el hecho de no poderte tener conmigo, se me hacia algo tan tonto y estúpido el hecho de que no entendieras, pero hay veces en las que necesitamos estar cierta parte atrás para poder recolectar lo necesario, y poder dar un gran paso adelante posterior a recolectar ya todo lo necesario…
+          </p>
+          <p>
+            Se que yo no soy perfecto, sé que me hace falta mucho… por eso mismo decidí ir al psicólogo, quiero que me tengas al 100, no quiero que me veas mal, te pido disculpas por todas las cosas feas que te dije en su momento, tal vez si es cierto que tenía el derecho, pero no debía, creas o no son cosas de las que me arrepiento, pero sé que ahora mi principal camino es estar junto a ti, apoyándote, como el inicio, no me importan los demás, no me importa nadie más… solo tú, porque si no es contigo, no quiero con nadie más, me di cuenta que no puedo, no me basta, nadie tiene tu forma única de ser, y para que quiero a alguien más, si de verdad quiero tener a la original.
+          </p>
+          <p>
+            Durante todo este tiempo, me doy cuenta de que no puedo olvidarte, que nada es lo mismo sin ti, yo no quiero un remplazo, quiero tenerte, eres mi deseo, eres lo que más anhelo, siempre te amare y agradezco a la vida y a dios mismo por haberte creado, gracias por ser la mujer perfecta de mi vida Dibanhi…
+          </p>
+
+          <div class="signature">
+            <div class="line"></div>
+            <div class="sigText">
+              Con todo el amor del F MUNDO,<br />
+              <!-- ✍️ TU NOMBRE -->
+              <span class="sigName">MiniRoaSevillaTyson</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="quoteBox">
+          <div class="quoteMark">“</div>
+          <div class="quoteText">
+            <!-- ✍️ FRASE BONITA CORTA -->
+            Te adoro mi vida, eres mi más grande deseo y nada en el mundo cambiara eso...
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MOMENTOS (TIMELINE) -->
+    <section class="section">
+      <h2 class="h2 center">Momentos que guardo 🌷</h2>
+      <p class="muted center">
+        <!-- ✍️ SUBTEXTO -->
+        “Pequeñas cosas que se volvieron enormes en mí”
+      </p>
+
+      <div class="timeline">
+        <!-- ✍️ SOLO CAMBIA EL TEXTO EN CADA ITEM -->
+        <article class="tItem">
+          <div class="tDot"></div>
+          <div class="tCard card">
+            <div class="tTop">
+              <span class="tag">🌸</span>
+              <span class="tDate">El día que te conocí...</span>
+            </div>
+            <h3>La Forma de Poderte Hablar...</h3>
+            <p>Recuerdo que me vi un puto tiktok toda la noche para poder hablar con chicas en el salón y justo me toca que la más hermosa de la puta uni eres tú.</p>
+          </div>
+        </article>
+
+        <article class="tItem">
+          <div class="tDot"></div>
+          <div class="tCard card">
+            <div class="tTop">
+              <span class="tag">🌷</span>
+              <span class="tDate">El 24 del 2024</span>
+            </div>
+            <h3>El Vestido Negro...</h3>
+            <p>En serio deberías de usar más vestidos, en serio que te ves hermosa con los vestidos y más cuando son negros.</p>
+          </div>
+        </article>
+
+        <article class="tItem">
+          <div class="tDot"></div>
+          <div class="tCard card">
+            <div class="tTop">
+              <span class="tag">💗</span>
+              <span class="tDate">Actual...</span>
+            </div>
+            <h3>Mi más Grande Deseo...</h3>
+            <p>Mami, yo tengo un par de fantasía' que solo provoca usted
+            Te las voy a decir pa' que las cumplamo' cuando nos volvamo' a ver
+            Quiero darte agresivo y a la misma vez bien lento
+            Besarte los lunare', las estría', los defecto'
+            Aunque ni sé porque yo diga "defectos", to' lo tuyo e' perfecto
+            Tengo fantasía'
+            De comerte, besarte, chingarte to' el día
+            Aunque no ere' de nadie, bebé, tú ere' mía
+            Sé que tiene' tus trauma', pero en mí confía, confía</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section id="galeria" class="section">
+      <div class="galleryHead">
+        <div>
+          <h2 class="h2">Nuestras fotos 📸</h2>
+          <p class="muted">Toca una para verla grande.</p>
+        </div>
+        <div class="counter" id="counter">0 fotos</div>
+      </div>
+
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <!-- PROMESA / FINAL -->
+    <section class="section">
+      <div class="card finalCard">
+        <div class="finalIcon">🌹</div>
+        <h2 class="h2 center">
+          <!-- ✍️ TÍTULO FINAL -->
+          Dicen que la Vida es un Infierno...
+        </h2>
+        <p class="muted center">
+          <!-- ✍️ TEXTO FINAL -->
+          Y es cierto de cierta manera... pero, ellos que van a saber de infierno si nunca han soportado casi un año sin hablarte, el vivir sin tí, eso si es el verdadero Infierno...
+        </p>
+
+        <div class="btnRow">
+          <button class="btn" id="hugBtn" type="button">🫶 Abracito Virtual</button>
+          <a class="btn secondary" href="#top" onclick="window.scrollTo({top:0, behavior:'smooth'})">Volver arriba</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <div class="muted small">
+        Hecho con flores rosas como te gustan, cierto?? TE AMO🌸 — <span id="year"></span>
+      </div>
+    </footer>
+  </main>
+
+  <!-- MODAL DE IMAGEN -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <button class="modalClose" id="modalClose" aria-label="Cerrar">✕</button>
+    <img id="modalImg" alt="Foto ampliada" />
+    <div class="modalCaption" id="modalCaption"></div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
